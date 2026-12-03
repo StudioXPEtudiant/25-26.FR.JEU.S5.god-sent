@@ -15,14 +15,14 @@
 [node name="Node3D" type="StaticBody3D" unique_id=1448869711]
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=389770659]
-transform = Transform3D(15.534847, 0, 0, 0, 1.5534847, 0, 0, 0, 15.534847, -0.34810686, -0.17798519, 0.062182426)
+transform = Transform3D(50, 0, 0, 0, 1.553, 0, 0, 0, 50, -0.34810686, -0.17798519, 0.062182426)
 mesh = SubResource("BoxMesh_2ac6n")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1661264714]
 transform = Transform3D(1, 0, 0, 0, 0.508711, 0.860937, 0, -0.860937, 0.508711, 0, 6.56333, 0)
 
 [node name="Area3D" type="Area3D" parent="DirectionalLight3D" unique_id=850106731]
-transform = Transform3D(10, 0, 0, 0, 0.50871116, -8.609373, 0, 0.8609373, 5.0871115, 0, -3.3388393, -5.6506157)
+transform = Transform3D(50, 0, 0, 0, 0.76306665, -43.046864, 0, 1.2914059, 25.435555, 0, -3.3388393, -5.6506157)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="DirectionalLight3D/Area3D" unique_id=1050900788]
 shape = SubResource("BoxShape3D_nujgi")
@@ -34,7 +34,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.961733, 1.18422, 2.72046)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.81457, 1.65504, 2.31862)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=167972558]
-transform = Transform3D(15, 0, 0, 0, 1.5, 0, 0, 0, 15, 0, 0, 0)
+transform = Transform3D(50, 0, 0, 0, 1.5, 0, 0, 0, 50, 0, 0, 0)
 shape = SubResource("BoxShape3D_vpht6")
 
 [node name="ennemie" parent="." unique_id=924802143 node_paths=PackedStringArray("player") instance=ExtResource("2_3xr2b")]
