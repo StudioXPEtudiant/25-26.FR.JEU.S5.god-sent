@@ -28,6 +28,7 @@ material = SubResource("StandardMaterial3D_g3s2s")
 mass = 0.217
 physics_material_override = SubResource("PhysicsMaterial_i3pqv")
 gravity_scale = 1.33
+lock_rotation = true
 script = ExtResource("1_y8g3p")
 
 [node name="Area3D2" type="Area3D" parent="." unique_id=1566532991]
