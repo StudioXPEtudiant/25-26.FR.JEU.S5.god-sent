@@ -10,6 +10,6 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	self.global_position=Player.global_position+Vector3(0,10,0)
-	self.rotation=Vector3(-90,0,0)
+	
 	
 	pass
